@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home - Remember Me</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <div class="card">
+    <h2 id="welcome-msg">Welcome!</h2>
+ 
+    <div class="cookie-info">
+      <p class="info-label">Active Cookie Details</p>
+      <table>
+        <tr>
+          <td>Name</td>
+          <td><code id="cookie-name">-</code></td>
+        </tr>
+        <tr>
+          <td>Value</td>
+          <td><code id="cookie-value">-</code></td>
+        </tr>
+        <tr>
+          <td>Status</td>
+          <td><code id="cookie-status">-</code></td>
+        </tr>
+      </table>
+    </div>
+ 
+    <button class="logout-btn" onclick="logout()">Log Out</button>
+  </div>
+ 
+  <script src="app.js"></script>
+ 
+</body>
+</html>
